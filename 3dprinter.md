@@ -36,7 +36,23 @@ These hints/step are not to be used instead of thinking. Think about the problem
 
 ![overview of Prusa 3d Printer](prusa3dprinter.png)
 
-![overview of Prusa 3d Printer](prusa3dprinter.png) 
+![overview of Prusa 3d Printer](prusa3dprinter.png)
+## Equipment and Configurations
+
+### Prusa MK4S and Prusa CORE One+
+
+- Filament diameter: 1.75 mm
+- Nozzle diameter: 0.4 mm
+- Nozzle type: Prusa Nextruder high-flow brass CHT (factory default, not hardened)
+- Print sheet: Prusa satin powder-coated steel sheet
+  - Do not apply adhesives without approval from the Makerspace team.
+
+### Filament Dryer
+
+- Model: Creality Filament Dry Box 2.0
+- Maximum temperature: 65°C
+- Built-in humidity display
+
 ## Trouble Shooting
 
 ### General advice.
@@ -47,7 +63,7 @@ These hints/step are not to be used instead of thinking. Think about the problem
 
 Print comes loose from the bed during printing, causing either spaghetti or a plastic tumour to grow on your extruder.
 **Common causes:**
-1. Print bed is not clean - use an alcohol wipe to clean it and retry. Even oil from peoples hands can make adhesion less reliable.
+1. Print bed is not clean - use an IPA wipe or wash the sheet with warm water and dish soap available in the kitchen. Do not use hand soap. Dry completely before reinstalling. Even oil from peoples hands can make adhesion less reliable.
 2. Model has small footprint on the bed - Add BRIM in your slicer if the model has a flat bottom, and/or a RAFT if it has a curved bottom.
 3. A part of the print has “curled” up and caught on the nozzle - Look at supports or a BRIM in the slicer, and consider increasing bed temperature.
 
