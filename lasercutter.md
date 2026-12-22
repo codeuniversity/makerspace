@@ -86,6 +86,10 @@ Once you have verified that:
 
 you may switch on the laser cutter and plug the USB A cable into your laptop.
 
+### Optional: prepare an SVG for a finger-jointed box
+
+If your project is a small enclosure, [CutReady’s box generator](https://cutready.site/laser-box-generator) can turn your dimensions and material thickness into an SVG of the panels. Import the SVG into xTool Studio, check the panel dimensions, and check the joint fit on scrap under the makerspace’s usual procedure before cutting the full set.
+
 ### Using the xTool s1
 
 The xTool s1 will not work without the physical key. The key can be booked as required. (see "5. Booking")
